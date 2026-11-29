@@ -1,0 +1,4968 @@
+{
+  "fetched_at": "2026-11-29T19:37:51.098535+00:00",
+  "sport": "soccer_epl",
+  "events": [
+    {
+      "id": "c7aff6bfea3ca1c4b177694977831b85",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-01T20:00:00Z",
+      "home_team": "Coventry City",
+      "away_team": "Ipswich Town"
+    },
+    {
+      "id": "836ad618789e171f7357649ce8e62b49",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "home_team": "Chelsea",
+      "away_team": "Crystal Palace"
+    },
+    {
+      "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "home_team": "Hull City",
+      "away_team": "Nottingham Forest"
+    },
+    {
+      "id": "10abd18165c999264777913e42c9f96c",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "home_team": "Manchester City",
+      "away_team": "Leeds United"
+    },
+    {
+      "id": "9629fcc970336d106d144eaa25cec853",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "home_team": "Liverpool",
+      "away_team": "Sunderland"
+    },
+    {
+      "id": "5f5235df01a384e23ff224101ff175e1",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "home_team": "Brentford",
+      "away_team": "Arsenal"
+    },
+    {
+      "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "home_team": "Aston Villa",
+      "away_team": "Everton"
+    },
+    {
+      "id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "home_team": "Bournemouth",
+      "away_team": "Brighton and Hove Albion"
+    },
+    {
+      "id": "0c405290d0f977236962e55ba90c2c04",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-02T20:15:00Z",
+      "home_team": "Newcastle United",
+      "away_team": "Manchester United"
+    },
+    {
+      "id": "0c1ccc010b185ada698661a21316696c",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Fulham"
+    }
+  ],
+  "event_markets": [
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "h2h",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Coventry City",
+                    "price": 125
+                  },
+                  {
+                    "name": "Ipswich Town",
+                    "price": 200
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 250
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Coventry City",
+                    "price": 125
+                  },
+                  {
+                    "name": "Ipswich Town",
+                    "price": 210
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 240
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Coventry City",
+                    "price": 125
+                  },
+                  {
+                    "name": "Ipswich Town",
+                    "price": 200
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 260
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "totals",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "btts",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:39Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -180
+                  },
+                  {
+                    "name": "No",
+                    "price": 140
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:15Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -200
+                  },
+                  {
+                    "name": "No",
+                    "price": 154
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:48Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -185
+                  },
+                  {
+                    "name": "No",
+                    "price": 145
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "correct_score",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:36:39Z",
+                "outcomes": [
+                  {
+                    "name": "Coventry City:1|Ipswich Town:0",
+                    "price": 800
+                  },
+                  {
+                    "name": "Ipswich Town:1|Coventry City:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Coventry City:2|Ipswich Town:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Ipswich Town:2|Coventry City:0",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Coventry City:3|Ipswich Town:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Ipswich Town:3|Coventry City:0",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Coventry City:4|Ipswich Town:0",
+                    "price": 5000
+                  },
+                  {
+                    "name": "Ipswich Town:4|Coventry City:0",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Coventry City:5|Ipswich Town:0",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Coventry City:2|Ipswich Town:1",
+                    "price": 750
+                  },
+                  {
+                    "name": "Ipswich Town:2|Coventry City:1",
+                    "price": 950
+                  },
+                  {
+                    "name": "Coventry City:3|Ipswich Town:1",
+                    "price": 1500
+                  },
+                  {
+                    "name": "Ipswich Town:3|Coventry City:1",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Coventry City:4|Ipswich Town:1",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Ipswich Town:4|Coventry City:1",
+                    "price": 5000
+                  },
+                  {
+                    "name": "Coventry City:5|Ipswich Town:1",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Ipswich Town:5|Coventry City:1",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Coventry City:3|Ipswich Town:2",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Ipswich Town:3|Coventry City:2",
+                    "price": 2000
+                  },
+                  {
+                    "name": "Coventry City:4|Ipswich Town:2",
+                    "price": 5000
+                  },
+                  {
+                    "name": "Ipswich Town:4|Coventry City:2",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Coventry City:5|Ipswich Town:2",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Coventry City:4|Ipswich Town:3",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Ipswich Town:4|Coventry City:3",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Coventry City:0|Ipswich Town:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Coventry City:1|Ipswich Town:1",
+                    "price": 600
+                  },
+                  {
+                    "name": "Coventry City:2|Ipswich Town:2",
+                    "price": 950
+                  },
+                  {
+                    "name": "Coventry City:3|Ipswich Town:3",
+                    "price": 3500
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "player_shots",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "player_shots",
+                "last_update": "2026-11-29T19:36:15Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": 195,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": 230,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": 350,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": 360,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": 400,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": 550,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": 550,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": 650,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": 800,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": 800,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Daizen Maeda",
+                    "price": 1600,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": 1700,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": -900,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": -700,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": -500,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": -475,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": -450,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": -330,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": -330,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": -280,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": -250,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": -240,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Daizen Maeda",
+                    "price": -155,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": -145,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Bobby Thomas",
+                    "price": 175,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Stephen Mfuni",
+                    "price": 200,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdoul Guemissongui Ouattara",
+                    "price": 200,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Caleb Yirenkyi",
+                    "price": 270,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sasa Lukic",
+                    "price": 300,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Florentino Luis",
+                    "price": 300,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Leif Davis",
+                    "price": 360,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Matt Grimes",
+                    "price": 390,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jay Dasilva",
+                    "price": 390,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ethan Pinnock",
+                    "price": 390,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Milan van Ewijk",
+                    "price": 390,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Exequiel Palacios",
+                    "price": 430,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Dara O'Shea",
+                    "price": 500,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Issa Diop",
+                    "price": 1000,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": 410,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": 500,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": 750,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": 800,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": 950,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": 1300,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": 1300,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": 1600,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": 2000,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": 2000,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": -10000,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": -5000,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": -3000,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": -3000,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": -2500,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": -2000,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": -2000,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": -1500,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": -1250,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": -1100,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Daizen Maeda",
+                    "price": -700,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": -650,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Bobby Thomas",
+                    "price": -270,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdoul Guemissongui Ouattara",
+                    "price": -240,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Stephen Mfuni",
+                    "price": -230,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Caleb Yirenkyi",
+                    "price": -180,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sasa Lukic",
+                    "price": -170,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Florentino Luis",
+                    "price": -170,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Leif Davis",
+                    "price": -150,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ethan Pinnock",
+                    "price": -145,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Milan van Ewijk",
+                    "price": -145,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Matt Grimes",
+                    "price": -145,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jay Dasilva",
+                    "price": -140,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Exequiel Palacios",
+                    "price": -130,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Dara O'Shea",
+                    "price": -110,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Issa Diop",
+                    "price": 155,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": -270,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": -230,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": -170,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": -165,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": -150,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": -115,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": -115,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": 105,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": 120,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": 125,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Daizen Maeda",
+                    "price": 200,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": 220,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Bobby Thomas",
+                    "price": 650,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Stephen Mfuni",
+                    "price": 750,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdoul Guemissongui Ouattara",
+                    "price": 750,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Caleb Yirenkyi",
+                    "price": 1000,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sasa Lukic",
+                    "price": 1200,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Florentino Luis",
+                    "price": 1300,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Leif Davis",
+                    "price": 1500,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Milan van Ewijk",
+                    "price": 1600,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Matt Grimes",
+                    "price": 1700,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jay Dasilva",
+                    "price": 1700,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ethan Pinnock",
+                    "price": 1700,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Exequiel Palacios",
+                    "price": 1900,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": -115,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": 100,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": 155,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": 150,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": 170,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": 230,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": 230,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": 270,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": 310,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": 330,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Daizen Maeda",
+                    "price": 550,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": 600,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Bobby Thomas",
+                    "price": 2200,
+                    "point": 3.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "player_shots_on_target",
+                "last_update": "2026-11-29T19:36:15Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": -300,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": -290,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": -270,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": -195,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": -190,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": -165,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": -160,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": -130,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": -130,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": -120,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": -105,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Daizen Maeda",
+                    "price": -105,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdoul Guemissongui Ouattara",
+                    "price": 240,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Stephen Mfuni",
+                    "price": 250,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Florentino Luis",
+                    "price": 310,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Bobby Thomas",
+                    "price": 310,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Milan van Ewijk",
+                    "price": 310,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jay Dasilva",
+                    "price": 310,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Caleb Yirenkyi",
+                    "price": 320,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Matt Grimes",
+                    "price": 320,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Exequiel Palacios",
+                    "price": 380,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sasa Lukic",
+                    "price": 380,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ethan Pinnock",
+                    "price": 470,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Dara O'Shea",
+                    "price": 490,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Issa Diop",
+                    "price": 550,
+                    "point": 0.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": 550,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": 600,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": 650,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": 1000,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": 1000,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": 1300,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": 1500,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": 1900,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": 1900,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": 2000,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": 155,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": 165,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": 185,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jack Rudoni",
+                    "price": 250,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Emersonn Correia da Silva",
+                    "price": 260,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Yann Gboho",
+                    "price": 300,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Jaden Philogene-Bidace",
+                    "price": 350,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Gustavo Hamer",
+                    "price": 420,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Tatsuhiro Sakamoto",
+                    "price": 420,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Victor Torp",
+                    "price": 490,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdul Fatawu Issahaku",
+                    "price": 550,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Daizen Maeda",
+                    "price": 600,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Abdoul Guemissongui Ouattara",
+                    "price": 1900,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Stephen Mfuni",
+                    "price": 2000,
+                    "point": 1.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Sidiki Cherif",
+                    "price": 1800,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ellis Simms",
+                    "price": 2000,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Zian Flemming",
+                    "price": 2200,
+                    "point": 3.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "alternate_totals_corners",
+                "last_update": "2026-11-29T19:36:39Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "price": -200,
+                    "point": 8.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": 140,
+                    "point": 8.5
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "alternate_totals_corners",
+                "last_update": "2026-11-29T19:36:48Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "price": -350,
+                    "point": 7.5
+                  },
+                  {
+                    "name": "Over",
+                    "price": -200,
+                    "point": 8.5
+                  },
+                  {
+                    "name": "Over",
+                    "price": -120,
+                    "point": 9.5
+                  },
+                  {
+                    "name": "Over",
+                    "price": 135,
+                    "point": 10.5
+                  },
+                  {
+                    "name": "Over",
+                    "price": 205,
+                    "point": 11.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": 235,
+                    "point": 7.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": 140,
+                    "point": 8.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": -115,
+                    "point": 9.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": -185,
+                    "point": 10.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": -300,
+                    "point": 11.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "c7aff6bfea3ca1c4b177694977831b85",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "c7aff6bfea3ca1c4b177694977831b85",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-01T20:00:00Z",
+        "home_team": "Coventry City",
+        "away_team": "Ipswich Town",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "alternate_team_totals_corners",
+                "last_update": "2026-11-29T19:36:39Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "description": "Coventry City",
+                    "price": 550,
+                    "point": 8.5
+                  },
+                  {
+                    "name": "Under",
+                    "description": "Coventry City",
+                    "price": -1100,
+                    "point": 8.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ipswich Town",
+                    "price": -475,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Under",
+                    "description": "Ipswich Town",
+                    "price": 300,
+                    "point": 2.5
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "alternate_team_totals_corners",
+                "last_update": "2026-11-29T19:36:48Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "description": "Coventry City",
+                    "price": 110,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Under",
+                    "description": "Coventry City",
+                    "price": -155,
+                    "point": 5.5
+                  },
+                  {
+                    "name": "Over",
+                    "description": "Ipswich Town",
+                    "price": 105,
+                    "point": 4.5
+                  },
+                  {
+                    "name": "Under",
+                    "description": "Ipswich Town",
+                    "price": -145,
+                    "point": 4.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "h2h",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Chelsea",
+                    "price": -190
+                  },
+                  {
+                    "name": "Crystal Palace",
+                    "price": 410
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 370
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Chelsea",
+                    "price": -175
+                  },
+                  {
+                    "name": "Crystal Palace",
+                    "price": 400
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 350
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Chelsea",
+                    "price": -170
+                  },
+                  {
+                    "name": "Crystal Palace",
+                    "price": 425
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 350
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "totals",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "totals",
+                "last_update": "2026-11-29T19:35:48Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "price": 128,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": -158,
+                    "point": 3.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "btts",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:35:48Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -166
+                  },
+                  {
+                    "name": "No",
+                    "price": 130
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:37:41Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -175
+                  },
+                  {
+                    "name": "No",
+                    "price": 135
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:45Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -185
+                  },
+                  {
+                    "name": "No",
+                    "price": 145
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "correct_score",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:37:41Z",
+                "outcomes": [
+                  {
+                    "name": "Chelsea:1|Crystal Palace:0",
+                    "price": 850
+                  },
+                  {
+                    "name": "Crystal Palace:1|Chelsea:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Chelsea:2|Crystal Palace:0",
+                    "price": 750
+                  },
+                  {
+                    "name": "Crystal Palace:2|Chelsea:0",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Chelsea:3|Crystal Palace:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Crystal Palace:3|Chelsea:0",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Chelsea:4|Crystal Palace:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Crystal Palace:4|Chelsea:0",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Chelsea:5|Crystal Palace:0",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Chelsea:2|Crystal Palace:1",
+                    "price": 700
+                  },
+                  {
+                    "name": "Crystal Palace:2|Chelsea:1",
+                    "price": 1400
+                  },
+                  {
+                    "name": "Chelsea:3|Crystal Palace:1",
+                    "price": 900
+                  },
+                  {
+                    "name": "Crystal Palace:3|Chelsea:1",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Chelsea:4|Crystal Palace:1",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Crystal Palace:4|Chelsea:1",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Chelsea:5|Crystal Palace:1",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Chelsea:3|Crystal Palace:2",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Crystal Palace:3|Chelsea:2",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Chelsea:4|Crystal Palace:2",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Crystal Palace:4|Chelsea:2",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Chelsea:5|Crystal Palace:2",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Chelsea:4|Crystal Palace:3",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Crystal Palace:4|Chelsea:3",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Chelsea:5|Crystal Palace:3",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Chelsea:0|Crystal Palace:0",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Chelsea:1|Crystal Palace:1",
+                    "price": 700
+                  },
+                  {
+                    "name": "Chelsea:2|Crystal Palace:2",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Chelsea:3|Crystal Palace:3",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Chelsea:6|Crystal Palace:0",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Chelsea:6|Crystal Palace:1",
+                    "price": 8000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "player_shots",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "836ad618789e171f7357649ce8e62b49",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "836ad618789e171f7357649ce8e62b49",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Chelsea",
+        "away_team": "Crystal Palace",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "h2h",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Hull City",
+                    "price": 290
+                  },
+                  {
+                    "name": "Nottingham Forest",
+                    "price": -110
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 250
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Hull City",
+                    "price": 300
+                  },
+                  {
+                    "name": "Nottingham Forest",
+                    "price": -105
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 240
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Hull City",
+                    "price": 300
+                  },
+                  {
+                    "name": "Nottingham Forest",
+                    "price": -105
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 255
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "totals",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "btts",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:35:39Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -132
+                  },
+                  {
+                    "name": "No",
+                    "price": 104
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:34:56Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -140
+                  },
+                  {
+                    "name": "No",
+                    "price": 105
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:33Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -135
+                  },
+                  {
+                    "name": "No",
+                    "price": 105
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "correct_score",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:34:56Z",
+                "outcomes": [
+                  {
+                    "name": "Hull City:1|Nottingham Forest:0",
+                    "price": 1000
+                  },
+                  {
+                    "name": "Nottingham Forest:1|Hull City:0",
+                    "price": 650
+                  },
+                  {
+                    "name": "Hull City:2|Nottingham Forest:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Nottingham Forest:2|Hull City:0",
+                    "price": 800
+                  },
+                  {
+                    "name": "Hull City:3|Nottingham Forest:0",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Nottingham Forest:3|Hull City:0",
+                    "price": 1500
+                  },
+                  {
+                    "name": "Hull City:4|Nottingham Forest:0",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Nottingham Forest:4|Hull City:0",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Nottingham Forest:5|Hull City:0",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Hull City:2|Nottingham Forest:1",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Nottingham Forest:2|Hull City:1",
+                    "price": 650
+                  },
+                  {
+                    "name": "Hull City:3|Nottingham Forest:1",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Nottingham Forest:3|Hull City:1",
+                    "price": 1400
+                  },
+                  {
+                    "name": "Hull City:4|Nottingham Forest:1",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Nottingham Forest:4|Hull City:1",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Nottingham Forest:5|Hull City:1",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Hull City:3|Nottingham Forest:2",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Nottingham Forest:3|Hull City:2",
+                    "price": 2500
+                  },
+                  {
+                    "name": "Hull City:4|Nottingham Forest:2",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Nottingham Forest:4|Hull City:2",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Nottingham Forest:5|Hull City:2",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Nottingham Forest:4|Hull City:3",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Hull City:0|Nottingham Forest:0",
+                    "price": 900
+                  },
+                  {
+                    "name": "Hull City:1|Nottingham Forest:1",
+                    "price": 550
+                  },
+                  {
+                    "name": "Hull City:2|Nottingham Forest:2",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Hull City:3|Nottingham Forest:3",
+                    "price": 5000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "player_shots",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "4bd9a6fe4abb6774b3e8700b3dbe8d00",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Hull City",
+        "away_team": "Nottingham Forest",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "h2h",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Leeds United",
+                    "price": 380
+                  },
+                  {
+                    "name": "Manchester City",
+                    "price": -165
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 310
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Leeds United",
+                    "price": 375
+                  },
+                  {
+                    "name": "Manchester City",
+                    "price": -160
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 330
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Leeds United",
+                    "price": 380
+                  },
+                  {
+                    "name": "Manchester City",
+                    "price": -155
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 330
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "totals",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "totals",
+                "last_update": "2026-11-29T19:37:35Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "price": 146,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": -180,
+                    "point": 3.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "btts",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:37:35Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -168
+                  },
+                  {
+                    "name": "No",
+                    "price": 130
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:35:29Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -170
+                  },
+                  {
+                    "name": "No",
+                    "price": 130
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:33Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -165
+                  },
+                  {
+                    "name": "No",
+                    "price": 130
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "correct_score",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:35:29Z",
+                "outcomes": [
+                  {
+                    "name": "Manchester City:1|Leeds United:0",
+                    "price": 750
+                  },
+                  {
+                    "name": "Leeds United:1|Manchester City:0",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Manchester City:2|Leeds United:0",
+                    "price": 750
+                  },
+                  {
+                    "name": "Leeds United:2|Manchester City:0",
+                    "price": 2500
+                  },
+                  {
+                    "name": "Manchester City:3|Leeds United:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Leeds United:3|Manchester City:0",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Manchester City:4|Leeds United:0",
+                    "price": 2500
+                  },
+                  {
+                    "name": "Manchester City:5|Leeds United:0",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Manchester City:2|Leeds United:1",
+                    "price": 600
+                  },
+                  {
+                    "name": "Leeds United:2|Manchester City:1",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Manchester City:3|Leeds United:1",
+                    "price": 950
+                  },
+                  {
+                    "name": "Leeds United:3|Manchester City:1",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Manchester City:4|Leeds United:1",
+                    "price": 2200
+                  },
+                  {
+                    "name": "Leeds United:4|Manchester City:1",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Manchester City:5|Leeds United:1",
+                    "price": 5000
+                  },
+                  {
+                    "name": "Manchester City:3|Leeds United:2",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Leeds United:3|Manchester City:2",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Manchester City:4|Leeds United:2",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Leeds United:4|Manchester City:2",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Manchester City:5|Leeds United:2",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Manchester City:4|Leeds United:3",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Leeds United:4|Manchester City:3",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Manchester City:0|Leeds United:0",
+                    "price": 1500
+                  },
+                  {
+                    "name": "Manchester City:1|Leeds United:1",
+                    "price": 700
+                  },
+                  {
+                    "name": "Manchester City:2|Leeds United:2",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Manchester City:3|Leeds United:3",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Manchester City:6|Leeds United:1",
+                    "price": 12000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "player_shots",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "10abd18165c999264777913e42c9f96c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Manchester City",
+        "away_team": "Leeds United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "h2h",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Liverpool",
+                    "price": -340
+                  },
+                  {
+                    "name": "Sunderland",
+                    "price": 700
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 480
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Liverpool",
+                    "price": -325
+                  },
+                  {
+                    "name": "Sunderland",
+                    "price": 800
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 450
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Liverpool",
+                    "price": -300
+                  },
+                  {
+                    "name": "Sunderland",
+                    "price": 750
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 450
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "totals",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "btts",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:47Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -102
+                  },
+                  {
+                    "name": "No",
+                    "price": -126
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:57Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -115
+                  },
+                  {
+                    "name": "No",
+                    "price": -110
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "correct_score",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "player_shots",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "9629fcc970336d106d144eaa25cec853",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "9629fcc970336d106d144eaa25cec853",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T19:30:00Z",
+        "home_team": "Liverpool",
+        "away_team": "Sunderland",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "h2h",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Arsenal",
+                    "price": -110
+                  },
+                  {
+                    "name": "Brentford",
+                    "price": 290
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 260
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Arsenal",
+                    "price": -110
+                  },
+                  {
+                    "name": "Brentford",
+                    "price": 300
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 260
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Arsenal",
+                    "price": -115
+                  },
+                  {
+                    "name": "Brentford",
+                    "price": 295
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 265
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "totals",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "totals",
+                "last_update": "2026-11-29T19:35:53Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "price": 198,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": -250,
+                    "point": 3.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "btts",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:35:53Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -154
+                  },
+                  {
+                    "name": "No",
+                    "price": 120
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:34:40Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -150
+                  },
+                  {
+                    "name": "No",
+                    "price": 115
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:37:49Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -155
+                  },
+                  {
+                    "name": "No",
+                    "price": 115
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "correct_score",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:34:40Z",
+                "outcomes": [
+                  {
+                    "name": "Brentford:1|Arsenal:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Arsenal:1|Brentford:0",
+                    "price": 650
+                  },
+                  {
+                    "name": "Brentford:2|Arsenal:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Arsenal:2|Brentford:0",
+                    "price": 850
+                  },
+                  {
+                    "name": "Brentford:3|Arsenal:0",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Arsenal:3|Brentford:0",
+                    "price": 1500
+                  },
+                  {
+                    "name": "Brentford:4|Arsenal:0",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Arsenal:4|Brentford:0",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Arsenal:5|Brentford:0",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Brentford:2|Arsenal:1",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Arsenal:2|Brentford:1",
+                    "price": 650
+                  },
+                  {
+                    "name": "Brentford:3|Arsenal:1",
+                    "price": 2500
+                  },
+                  {
+                    "name": "Arsenal:3|Brentford:1",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Brentford:4|Arsenal:1",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Arsenal:4|Brentford:1",
+                    "price": 2500
+                  },
+                  {
+                    "name": "Arsenal:5|Brentford:1",
+                    "price": 7000
+                  },
+                  {
+                    "name": "Brentford:3|Arsenal:2",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Arsenal:3|Brentford:2",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Brentford:4|Arsenal:2",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Arsenal:4|Brentford:2",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Arsenal:5|Brentford:2",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Arsenal:4|Brentford:3",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Brentford:0|Arsenal:0",
+                    "price": 1000
+                  },
+                  {
+                    "name": "Brentford:1|Arsenal:1",
+                    "price": 550
+                  },
+                  {
+                    "name": "Brentford:2|Arsenal:2",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Brentford:3|Arsenal:3",
+                    "price": 4000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "player_shots",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "5f5235df01a384e23ff224101ff175e1",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "5f5235df01a384e23ff224101ff175e1",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Brentford",
+        "away_team": "Arsenal",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "h2h",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Aston Villa",
+                    "price": -105
+                  },
+                  {
+                    "name": "Everton",
+                    "price": 270
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 260
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Aston Villa",
+                    "price": 100
+                  },
+                  {
+                    "name": "Everton",
+                    "price": 260
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 260
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Aston Villa",
+                    "price": -105
+                  },
+                  {
+                    "name": "Everton",
+                    "price": 265
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 265
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "totals",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "btts",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:35Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -166
+                  },
+                  {
+                    "name": "No",
+                    "price": 130
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:44Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -160
+                  },
+                  {
+                    "name": "No",
+                    "price": 120
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:35:36Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -170
+                  },
+                  {
+                    "name": "No",
+                    "price": 130
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "correct_score",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:36:44Z",
+                "outcomes": [
+                  {
+                    "name": "Aston Villa:1|Everton:0",
+                    "price": 750
+                  },
+                  {
+                    "name": "Everton:1|Aston Villa:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Aston Villa:2|Everton:0",
+                    "price": 850
+                  },
+                  {
+                    "name": "Everton:2|Aston Villa:0",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Aston Villa:3|Everton:0",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Everton:3|Aston Villa:0",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Aston Villa:4|Everton:0",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Everton:4|Aston Villa:0",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Aston Villa:5|Everton:0",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Aston Villa:2|Everton:1",
+                    "price": 700
+                  },
+                  {
+                    "name": "Everton:2|Aston Villa:1",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Aston Villa:3|Everton:1",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Everton:3|Aston Villa:1",
+                    "price": 2200
+                  },
+                  {
+                    "name": "Aston Villa:4|Everton:1",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Everton:4|Aston Villa:1",
+                    "price": 7000
+                  },
+                  {
+                    "name": "Aston Villa:5|Everton:1",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Aston Villa:3|Everton:2",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Everton:3|Aston Villa:2",
+                    "price": 2500
+                  },
+                  {
+                    "name": "Aston Villa:4|Everton:2",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Everton:4|Aston Villa:2",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Aston Villa:5|Everton:2",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Aston Villa:4|Everton:3",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Everton:4|Aston Villa:3",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Aston Villa:0|Everton:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Aston Villa:1|Everton:1",
+                    "price": 600
+                  },
+                  {
+                    "name": "Aston Villa:2|Everton:2",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Aston Villa:3|Everton:3",
+                    "price": 4000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "player_shots",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "2198fb9aab762e9e1c8c6af4113a1d31",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "2198fb9aab762e9e1c8c6af4113a1d31",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Aston Villa",
+        "away_team": "Everton",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "h2h",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Bournemouth",
+                    "price": 115
+                  },
+                  {
+                    "name": "Brighton and Hove Albion",
+                    "price": 220
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 240
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Bournemouth",
+                    "price": 125
+                  },
+                  {
+                    "name": "Brighton and Hove Albion",
+                    "price": 200
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 270
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Bournemouth",
+                    "price": 120
+                  },
+                  {
+                    "name": "Brighton and Hove Albion",
+                    "price": 210
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 250
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "totals",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "btts",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:35:49Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -182
+                  },
+                  {
+                    "name": "No",
+                    "price": 142
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:35:28Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -175
+                  },
+                  {
+                    "name": "No",
+                    "price": 135
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:46Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -190
+                  },
+                  {
+                    "name": "No",
+                    "price": 140
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "correct_score",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:35:28Z",
+                "outcomes": [
+                  {
+                    "name": "Bournemouth:1|Brighton and Hove Albion:0",
+                    "price": 900
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:1|Bournemouth:0",
+                    "price": 1000
+                  },
+                  {
+                    "name": "Bournemouth:2|Brighton and Hove Albion:0",
+                    "price": 1000
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:2|Bournemouth:0",
+                    "price": 1500
+                  },
+                  {
+                    "name": "Bournemouth:3|Brighton and Hove Albion:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:3|Bournemouth:0",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Bournemouth:4|Brighton and Hove Albion:0",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:4|Bournemouth:0",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Bournemouth:5|Brighton and Hove Albion:0",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Bournemouth:2|Brighton and Hove Albion:1",
+                    "price": 700
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:2|Bournemouth:1",
+                    "price": 900
+                  },
+                  {
+                    "name": "Bournemouth:3|Brighton and Hove Albion:1",
+                    "price": 1400
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:3|Bournemouth:1",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Bournemouth:4|Brighton and Hove Albion:1",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:4|Bournemouth:1",
+                    "price": 5000
+                  },
+                  {
+                    "name": "Bournemouth:5|Brighton and Hove Albion:1",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:5|Bournemouth:1",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Bournemouth:3|Brighton and Hove Albion:2",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:3|Bournemouth:2",
+                    "price": 2200
+                  },
+                  {
+                    "name": "Bournemouth:4|Brighton and Hove Albion:2",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:4|Bournemouth:2",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Bournemouth:5|Brighton and Hove Albion:2",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Bournemouth:4|Brighton and Hove Albion:3",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Brighton and Hove Albion:4|Bournemouth:3",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Bournemouth:0|Brighton and Hove Albion:0",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Bournemouth:1|Brighton and Hove Albion:1",
+                    "price": 550
+                  },
+                  {
+                    "name": "Bournemouth:2|Brighton and Hove Albion:2",
+                    "price": 1000
+                  },
+                  {
+                    "name": "Bournemouth:3|Brighton and Hove Albion:3",
+                    "price": 3500
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "player_shots",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "28546d4aefd5efb320c2d2ceee11b66d",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "28546d4aefd5efb320c2d2ceee11b66d",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Bournemouth",
+        "away_team": "Brighton and Hove Albion",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "h2h",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Manchester United",
+                    "price": 185
+                  },
+                  {
+                    "name": "Newcastle United",
+                    "price": 125
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 280
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Manchester United",
+                    "price": 190
+                  },
+                  {
+                    "name": "Newcastle United",
+                    "price": 120
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 290
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Manchester United",
+                    "price": 180
+                  },
+                  {
+                    "name": "Newcastle United",
+                    "price": 125
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 285
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "totals",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "totals",
+                "last_update": "2026-11-29T19:36:37Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "price": 124,
+                    "point": 3.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": -152,
+                    "point": 3.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "btts",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:37Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -225
+                  },
+                  {
+                    "name": "No",
+                    "price": 165
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:37Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -235
+                  },
+                  {
+                    "name": "No",
+                    "price": 180
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:34:50Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -265
+                  },
+                  {
+                    "name": "No",
+                    "price": 190
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "correct_score",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:36:37Z",
+                "outcomes": [
+                  {
+                    "name": "Newcastle United:1|Manchester United:0",
+                    "price": 1000
+                  },
+                  {
+                    "name": "Manchester United:1|Newcastle United:0",
+                    "price": 1400
+                  },
+                  {
+                    "name": "Newcastle United:2|Manchester United:0",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Manchester United:2|Newcastle United:0",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Newcastle United:3|Manchester United:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Manchester United:3|Newcastle United:0",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Newcastle United:4|Manchester United:0",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Manchester United:4|Newcastle United:0",
+                    "price": 5000
+                  },
+                  {
+                    "name": "Newcastle United:5|Manchester United:0",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Newcastle United:2|Manchester United:1",
+                    "price": 850
+                  },
+                  {
+                    "name": "Manchester United:2|Newcastle United:1",
+                    "price": 900
+                  },
+                  {
+                    "name": "Newcastle United:3|Manchester United:1",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Manchester United:3|Newcastle United:1",
+                    "price": 1500
+                  },
+                  {
+                    "name": "Newcastle United:4|Manchester United:1",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Manchester United:4|Newcastle United:1",
+                    "price": 3500
+                  },
+                  {
+                    "name": "Newcastle United:5|Manchester United:1",
+                    "price": 7000
+                  },
+                  {
+                    "name": "Manchester United:5|Newcastle United:1",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Newcastle United:3|Manchester United:2",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Manchester United:3|Newcastle United:2",
+                    "price": 1800
+                  },
+                  {
+                    "name": "Newcastle United:4|Manchester United:2",
+                    "price": 3000
+                  },
+                  {
+                    "name": "Manchester United:4|Newcastle United:2",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Newcastle United:5|Manchester United:2",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Manchester United:5|Newcastle United:2",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Newcastle United:4|Manchester United:3",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Manchester United:4|Newcastle United:3",
+                    "price": 6000
+                  },
+                  {
+                    "name": "Manchester United:5|Newcastle United:3",
+                    "price": 13000
+                  },
+                  {
+                    "name": "Newcastle United:0|Manchester United:0",
+                    "price": 1600
+                  },
+                  {
+                    "name": "Newcastle United:1|Manchester United:1",
+                    "price": 700
+                  },
+                  {
+                    "name": "Newcastle United:2|Manchester United:2",
+                    "price": 900
+                  },
+                  {
+                    "name": "Newcastle United:3|Manchester United:3",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Newcastle United:4|Manchester United:4",
+                    "price": 12000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "player_shots",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c405290d0f977236962e55ba90c2c04",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "0c405290d0f977236962e55ba90c2c04",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-02T20:15:00Z",
+        "home_team": "Newcastle United",
+        "away_team": "Manchester United",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "h2h",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Fulham",
+                    "price": 310
+                  },
+                  {
+                    "name": "Tottenham Hotspur",
+                    "price": -125
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 270
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:36Z",
+                "outcomes": [
+                  {
+                    "name": "Fulham",
+                    "price": 310
+                  },
+                  {
+                    "name": "Tottenham Hotspur",
+                    "price": -120
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 260
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "h2h",
+                "last_update": "2026-11-29T19:37:34Z",
+                "outcomes": [
+                  {
+                    "name": "Fulham",
+                    "price": 330
+                  },
+                  {
+                    "name": "Tottenham Hotspur",
+                    "price": -130
+                  },
+                  {
+                    "name": "Draw",
+                    "price": 280
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "totals",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "totals",
+                "last_update": "2026-11-29T19:37:14Z",
+                "outcomes": [
+                  {
+                    "name": "Over",
+                    "price": -130,
+                    "point": 2.5
+                  },
+                  {
+                    "name": "Under",
+                    "price": 106,
+                    "point": 2.5
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "btts",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": [
+          {
+            "key": "fanduel",
+            "title": "FanDuel",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:37:14Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -142
+                  },
+                  {
+                    "name": "No",
+                    "price": 112
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:34:29Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -145
+                  },
+                  {
+                    "name": "No",
+                    "price": 110
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "draftkings",
+            "title": "DraftKings",
+            "markets": [
+              {
+                "key": "btts",
+                "last_update": "2026-11-29T19:36:33Z",
+                "outcomes": [
+                  {
+                    "name": "Yes",
+                    "price": -150
+                  },
+                  {
+                    "name": "No",
+                    "price": 115
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "correct_score",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": [
+          {
+            "key": "fanatics",
+            "title": "Fanatics",
+            "markets": [
+              {
+                "key": "correct_score",
+                "last_update": "2026-11-29T19:34:29Z",
+                "outcomes": [
+                  {
+                    "name": "Tottenham Hotspur:1|Fulham:0",
+                    "price": 650
+                  },
+                  {
+                    "name": "Fulham:1|Tottenham Hotspur:0",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Tottenham Hotspur:2|Fulham:0",
+                    "price": 800
+                  },
+                  {
+                    "name": "Fulham:2|Tottenham Hotspur:0",
+                    "price": 1900
+                  },
+                  {
+                    "name": "Tottenham Hotspur:3|Fulham:0",
+                    "price": 1200
+                  },
+                  {
+                    "name": "Fulham:3|Tottenham Hotspur:0",
+                    "price": 5000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:4|Fulham:0",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Fulham:4|Tottenham Hotspur:0",
+                    "price": 12000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:5|Fulham:0",
+                    "price": 7000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:2|Fulham:1",
+                    "price": 650
+                  },
+                  {
+                    "name": "Fulham:2|Tottenham Hotspur:1",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Tottenham Hotspur:3|Fulham:1",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Fulham:3|Tottenham Hotspur:1",
+                    "price": 2500
+                  },
+                  {
+                    "name": "Tottenham Hotspur:4|Fulham:1",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Fulham:4|Tottenham Hotspur:1",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:5|Fulham:1",
+                    "price": 8000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:3|Fulham:2",
+                    "price": 2000
+                  },
+                  {
+                    "name": "Fulham:3|Tottenham Hotspur:2",
+                    "price": 2800
+                  },
+                  {
+                    "name": "Tottenham Hotspur:4|Fulham:2",
+                    "price": 4000
+                  },
+                  {
+                    "name": "Fulham:4|Tottenham Hotspur:2",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:5|Fulham:2",
+                    "price": 9000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:4|Fulham:3",
+                    "price": 10000
+                  },
+                  {
+                    "name": "Tottenham Hotspur:0|Fulham:0",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Tottenham Hotspur:1|Fulham:1",
+                    "price": 600
+                  },
+                  {
+                    "name": "Tottenham Hotspur:2|Fulham:2",
+                    "price": 1100
+                  },
+                  {
+                    "name": "Tottenham Hotspur:3|Fulham:3",
+                    "price": 4000
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "correct_score_h1",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "player_shots",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "player_shots_on_target",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "alternate_totals_corners",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": []
+      }
+    },
+    {
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "market": "alternate_team_totals_corners",
+      "data": {
+        "id": "0c1ccc010b185ada698661a21316696c",
+        "sport_key": "soccer_epl",
+        "sport_title": "EPL",
+        "commence_time": "2026-12-03T20:00:00Z",
+        "home_team": "Tottenham Hotspur",
+        "away_team": "Fulham",
+        "bookmakers": []
+      }
+    }
+  ]
+}
